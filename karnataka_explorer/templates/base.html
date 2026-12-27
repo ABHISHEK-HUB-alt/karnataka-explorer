@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Find your next Karnataka escape with Karnataka Explorer.">
+  <title>{% block title %}Karnataka Explorer{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ url_for('index') }}" aria-label="Karnataka Explorer home">
+      <span class="brand-mark" aria-hidden="true">ke</span>
+      <span class="brand-copy"><strong>Karnataka</strong><span>EXPLORER</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="{{ url_for('index') }}" {% if request.endpoint == 'index' %}aria-current="page"{% endif %}>Explore</a>
+      <a href="{{ url_for('itinerary') }}" {% if request.endpoint == 'itinerary' %}aria-current="page"{% endif %}>My itinerary <span class="nav-arrow">↗</span></a>
+    </nav>
+    <a class="header-cta" href="{{ url_for('index') }}#destinations">Find a place <span aria-hidden="true">↗</span></a>
+  </header>
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}<div class="flash-stack" role="status">{% for category, message in messages %}<p class="flash flash--{{ category }}">{{ message }}</p>{% endfor %}</div>{% endif %}
+  {% endwith %}
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-footer">
+    <a class="brand brand--footer" href="{{ url_for('index') }}"><span class="brand-mark" aria-hidden="true">ke</span><span class="brand-copy"><strong>Karnataka</strong><span>EXPLORER</span></span></a>
+    <p>Find a place that feels like your kind of Karnataka.</p>
+    <span class="footer-credit">Made for curious journeys <span aria-hidden="true">✳</span></span>
+  </footer>
+</body>
+</html>
+
