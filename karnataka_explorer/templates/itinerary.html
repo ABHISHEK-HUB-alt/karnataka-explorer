@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}My itinerary · Karnataka Explorer{% endblock %}
+{% block content %}
+<section class="itinerary-head"><p class="eyebrow">YOUR JOURNEY, YOUR WAY</p><h1>A few places.<br><em>A whole lot to feel.</em></h1><p>Keep the places you love in one spot. Your list stays in this browser session.</p><span class="itinerary-count">{{ places|length }} PLACE{% if places|length != 1 %}S{% endif %} SAVED</span></section>
+{% if places %}
+<section class="itinerary-list" aria-label="Saved destinations">
+  {% for place in places %}<article class="itinerary-item"><div class="itinerary-number">{{ "%02d"|format(loop.index) }}</div><div class="itinerary-art place-visual--{{ place.category|lower }}"><span>{% if place.category == 'Heritage' %}⌂{% elif place.category == 'Coast' %}≈{% elif place.category == 'Nature' %}⌁{% elif place.category == 'Adventure' %}↟{% else %}✳{% endif %}</span></div><div class="itinerary-info"><div class="place-meta"><span>{{ place.region }}</span><span class="meta-dot">·</span><span>{{ place.category }}</span></div><h2><a href="{{ url_for('place_detail', slug=place.slug) }}">{{ place.name }}</a></h2><p>{{ place.summary }}</p></div><span class="duration itinerary-duration">◷ &nbsp;{{ place.duration }}</span><form method="post" action="{{ url_for('remove_from_itinerary', place_id=place.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="remove-button" type="submit" aria-label="Remove {{ place.name }} from itinerary">Remove <span aria-hidden="true">×</span></button></form></article>{% endfor %}
+</section>
+<div class="itinerary-actions"><p>Plans can change. That's part of the fun.</p><a class="button button--dark" href="{{ url_for('index') }}">Add another place <span>↗</span></a></div>
+{% else %}
+<section class="empty-state itinerary-empty"><span class="empty-icon">✳</span><h2>Your next trip is a blank page.</h2><p>Save a few destinations as you explore, then come back here to see them together.</p><a class="button button--dark" href="{{ url_for('index') }}#destinations">Find your first place <span>↗</span></a></section>
+{% endif %}
+{% endblock %}
+
