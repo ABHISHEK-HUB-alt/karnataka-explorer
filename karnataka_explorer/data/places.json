@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "hampi", "name": "Hampi", "district": "Vijayanagara", "region": "North Karnataka", "category": "Heritage",
+    "summary": "Explore the stone city of the Vijayanagara Empire, framed by granite boulders and the Tungabhadra River.",
+    "description": "Hampi brings together monumental temple architecture, historic streets, river landscapes, and striking boulder-strewn terrain. Plan time for the wider archaeological landscape instead of treating the main monuments as a quick stop.",
+    "tags": "ruins,temples,architecture,photography,history", "best_time": "October to February", "duration": "2–3 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/hampi/", "featured": 1
+  },
+  {
+    "slug": "mysuru", "name": "Mysuru", "district": "Mysuru", "region": "South Karnataka", "category": "Heritage",
+    "summary": "A cultural city known for its palace, traditional arts, markets, and the Chamundi Hills skyline.",
+    "description": "Mysuru is a strong base for architecture, museums, local food, and neighbourhood walks. The palace precinct and Chamundi Hill are popular starting points; check attraction timings before setting the day's route.",
+    "tags": "palace,culture,museums,food,architecture", "best_time": "October to March", "duration": "2 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/mysuru/", "featured": 1
+  },
+  {
+    "slug": "coorg", "name": "Coorg (Kodagu)", "district": "Kodagu", "region": "Malnad", "category": "Nature",
+    "summary": "Coffee country of forested hills, river origins, waterfalls, and Kodava culture.",
+    "description": "Kodagu rewards a slower trip through coffee-growing landscapes, forest edges, and small towns. Abbey Falls, Raja's Seat, and the region's cultural sites are common highlights; rainfall can affect outdoor plans.",
+    "tags": "coffee,waterfalls,forest,hills,culture", "best_time": "October to March", "duration": "2–3 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/coorg/", "featured": 1
+  },
+  {
+    "slug": "gokarna", "name": "Gokarna", "district": "Uttara Kannada", "region": "Coastal Karnataka", "category": "Coast",
+    "summary": "A coastal town where temple heritage meets beach walks along the Arabian Sea.",
+    "description": "Gokarna is known for its pilgrimage centre and a string of beaches connected by coastal paths and local transport. Sea conditions change through the year, so follow local guidance and posted swimming advisories.",
+    "tags": "beach,temples,coast,sunsets,walking", "best_time": "November to February", "duration": "2 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/gokarna/", "featured": 1
+  },
+  {
+    "slug": "badami", "name": "Badami", "district": "Bagalkote", "region": "North Karnataka", "category": "Heritage",
+    "summary": "Sandstone cave temples and early Chalukyan architecture set against a dramatic red-rock landscape.",
+    "description": "Badami's cave temples overlook Agastya Lake and anchor a wider heritage circuit that includes Aihole and Pattadakal. Allow time for the climb between sites and visit exposed monuments during cooler parts of the day.",
+    "tags": "cave-temples,architecture,history,heritage,photography", "best_time": "October to February", "duration": "1–2 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/badami/", "featured": 1
+  },
+  {
+    "slug": "aihole", "name": "Aihole", "district": "Bagalkote", "region": "North Karnataka", "category": "Heritage",
+    "summary": "An important temple town with a wide range of early Indian architectural forms.",
+    "description": "Aihole is often paired with Badami and Pattadakal to understand the development of temple architecture in the Malaprabha valley. The monuments are spread across several groups, so plan transport between clusters.",
+    "tags": "temples,architecture,history,heritage", "best_time": "October to February", "duration": "Half day",
+    "source_url": "https://karnatakatourism.org/en/experiences/hampi-aihole-pattadakal-badami/", "featured": 0
+  },
+  {
+    "slug": "pattadakal", "name": "Pattadakal", "district": "Bagalkote", "region": "North Karnataka", "category": "Heritage",
+    "summary": "A UNESCO-listed temple complex that reflects a meeting of northern and southern architectural styles.",
+    "description": "Pattadakal sits within the Malaprabha valley heritage circuit and is usually visited alongside Aihole and Badami. The compact complex is best explored with time to notice the variety of carved temple forms.",
+    "tags": "unesco,temples,architecture,history", "best_time": "October to February", "duration": "Half day",
+    "source_url": "https://karnatakatourism.org/en/experiences/hampi-aihole-pattadakal-badami/", "featured": 0
+  },
+  {
+    "slug": "chikkamagaluru", "name": "Chikkamagaluru", "district": "Chikkamagaluru", "region": "Malnad", "category": "Nature",
+    "summary": "A Western Ghats hill district with coffee estates, forest drives, and high viewpoints.",
+    "description": "Chikkamagaluru is a base for exploring the Baba Budangiri and Mullayanagiri ranges, coffee landscapes, and nearby waterfalls. Mountain weather can change quickly; confirm road and trail conditions before heading out.",
+    "tags": "coffee,hills,trekking,waterfalls,viewpoints", "best_time": "September to March", "duration": "2–3 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/", "featured": 1
+  },
+  {
+    "slug": "dandeli", "name": "Dandeli", "district": "Uttara Kannada", "region": "Malnad", "category": "Adventure",
+    "summary": "A forest and river destination for guided nature experiences in the Western Ghats.",
+    "description": "Dandeli is associated with Kali River landscapes and wildlife-rich forests. Choose licensed local operators for activities, respect protected-area rules, and check seasonal conditions before booking river experiences.",
+    "tags": "wildlife,river,forest,rafting,nature", "best_time": "October to May", "duration": "2 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/", "featured": 0
+  },
+  {
+    "slug": "jog-falls", "name": "Jog Falls", "district": "Shivamogga", "region": "Malnad", "category": "Nature",
+    "summary": "A major waterfall on the Sharavathi River, surrounded by the green landscapes of the Ghats.",
+    "description": "Jog Falls is a seasonal landscape shaped by rainfall and reservoir releases. View conditions vary significantly through the year; check current access and water conditions before travelling.",
+    "tags": "waterfall,river,viewpoints,photography,monsoon", "best_time": "July to January", "duration": "Half day",
+    "source_url": "https://karnatakatourism.org/en/destinations/", "featured": 0
+  },
+  {
+    "slug": "bengaluru", "name": "Bengaluru", "district": "Bengaluru Urban", "region": "South Karnataka", "category": "City",
+    "summary": "A modern garden city with historic landmarks, neighbourhood food, parks, and a lively arts scene.",
+    "description": "Bengaluru mixes heritage sites such as the Palace and Fort with public gardens, galleries, breweries, and regional food. Traffic can shape travel time, so group activities by neighbourhood.",
+    "tags": "city,parks,food,history,arts", "best_time": "October to February", "duration": "2–3 days",
+    "source_url": "https://karnatakatourism.org/en/destinations/", "featured": 0
+  },
+  {
+    "slug": "belur-halebidu", "name": "Belur & Halebidu", "district": "Hassan", "region": "South Karnataka", "category": "Heritage",
+    "summary": "Hoysala temples known for intricate stone carvings and richly detailed sculpture.",
+    "description": "Belur and Halebidu form a rewarding heritage day trip in Hassan district. Their carved temple surfaces are best appreciated at an unhurried pace; combine the two sites with local transport planning.",
+    "tags": "temples,sculpture,architecture,history,heritage", "best_time": "October to March", "duration": "1 day",
+    "source_url": "https://karnatakatourism.org/en/destinations/", "featured": 0
+  }
+]
+
